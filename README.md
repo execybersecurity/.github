@@ -242,7 +242,7 @@ Found a vulnerability in anything we build or operate? We practise what we preac
 
 <span align=“center”>
 ```
-AI suggests. Humans approve. Systems evolve.
+<b>AI suggests. Humans approve. Systems evolve.</b>
 ```
 </span>
 <br/><br/>
