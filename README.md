@@ -238,13 +238,14 @@ Found a vulnerability in anything we build or operate? We practise what we preac
 <br/>
 
 <sub>
+<br/>
 
 ```
 AI suggests. Humans approve. Systems evolve.
 ```
 
 **.exe Cybersecurity Solutions (Pty) Ltd** · Johannesburg, South Africa
-<br/>
+<br/><br/>
 <i>Every system runs on trust. We test whether it should.</i>
 
 </sub>
