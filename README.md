@@ -236,9 +236,10 @@ Found a vulnerability in anything we build or operate? We practise what we preac
 [![Visit our website](https://img.shields.io/badge/Visit_Website-B24BFF?style=for-the-badge)](https://www.execybersecurity.co.za)
 
 
-<i>Every system runs on trust. We test whether it should.</i>
 <sub><br/>
 <br/>
+
+<i>Every system runs on trust. We test whether it should.</i>
 
 ```
 AI suggests. Humans approve. Systems evolve.
