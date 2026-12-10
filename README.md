@@ -236,14 +236,15 @@ Found a vulnerability in anything we build or operate? We practise what we preac
 [![Visit our website](https://img.shields.io/badge/Visit_Website-B24BFF?style=for-the-badge)](https://www.execybersecurity.co.za)
 
 
-<sub><br/>
-<br/>
+<sub>
 
 <i>Every system runs on trust. We test whether it should.</i>
 
+<span align=“center”>
 ```
 AI suggests. Humans approve. Systems evolve.
 ```
+</span>
 <br/><br/>
 **.exe Cybersecurity Solutions (Pty) Ltd** · Johannesburg, South Africa
 <br/><br/>
