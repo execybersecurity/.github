@@ -221,7 +221,7 @@ Penetration tester, digital forensic investigator and active HackerOne researche
 
 Found a vulnerability in anything we build or operate? We practise what we preach.
 
-- Report privately to **info@execybersecurity.co.za** with the subject line `SECURITY DISCLOSURE`.
+- Report privately to **security@execybersecurity.co.za** with the subject line `SECURITY DISCLOSURE`.
 - Include reproduction steps, impact and any proof-of-concept.
 - Please don't access data beyond what's needed to demonstrate the issue, and give us reasonable time to fix it before public disclosure.
 - Good-faith research is welcome here. We'll acknowledge you, keep you updated, and credit you if you wish.
