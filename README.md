@@ -235,7 +235,7 @@ Found a vulnerability in anything we build or operate? We practise what we preac
 [![Book an assessment](https://img.shields.io/badge/Book_an_Assessment-00E5FF?style=for-the-badge&logoColor=0b0d18&labelColor=00E5FF&color=00E5FF)](mailto:info@execybersecurity.co.za?subject=Security%20Assessment%20Enquiry)
 [![Visit our website](https://img.shields.io/badge/Visit_Website-B24BFF?style=for-the-badge)](https://www.execybersecurity.co.za)
 
-<br/>
+
 <i>Every system runs on trust. We test whether it should.</i>
 <sub><br/>
 <br/>
