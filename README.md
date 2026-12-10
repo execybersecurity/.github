@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt=".exe Cybersecurity Solutions — AI suggests. Humans approve. Systems evolve." width="100%"/>
+<img src="./banner.svg" alt=".exe Cybersecurity Solutions — AI suggests. Humans approve. Systems evolve." width="100%"/>
 
 <br/>
 
